@@ -1,0 +1,31 @@
+@keyframes slideIn {
+  from {
+    transform: translateX(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Keyboard shortcut hints */
+.shortcuts {
+  position: absolute;
+  bottom: 80px;
+  left: 24px;
+  color: rgba(255, 255, 255, 0.25);
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.8;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.shortcuts kbd {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  padding: 1px 4px;
+  font-size: 10px;
+}
